@@ -56,3 +56,4 @@ public class BankAccount {
 //助けてください
 //助けてください
 //助けてください
+//死にたい
